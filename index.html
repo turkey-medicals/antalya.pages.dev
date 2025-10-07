@@ -1,0 +1,452 @@
+```html name="antalya-property-landing-page.html"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Antalya Property For Sale, Rent, Buy & Sell | Turkish Classified</title>
+  <meta name="description" content="Find the best Antalya property for sale, rent, buy and sell. Explore homes, apartments, villas, and commercial real estate in Antalya and popular locations. Contact us: info@turkishclassified.com or WhatsApp +90 552 59 59 4 59 2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap">
+  <style>
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f7f8fa;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #028090;
+      color: #fff;
+      padding: 40px 0 30px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px 0;
+      font-size: 2.3rem;
+      letter-spacing: 2px;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin: 0;
+    }
+    .cta-btn {
+      display: inline-block;
+      background: #f1c40f;
+      color: #222;
+      padding: 12px 30px;
+      margin-top: 28px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .cta-btn:hover {
+      background: #ffd700;
+      color: #028090;
+    }
+    nav {
+      background: #05668d;
+      color: #fff;
+      text-align: center;
+      padding: 12px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 500;
+      font-size: 1.05rem;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #f1c40f;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 35px auto;
+      padding: 0 18px;
+    }
+    .section {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+      margin-bottom: 36px;
+      padding: 32px 24px 28px 24px;
+    }
+    .section h2 {
+      color: #028090;
+      margin-bottom: 16px;
+      font-size: 1.6rem;
+    }
+    .section h3 {
+      color: #05668d;
+      margin-top: 30px;
+      margin-bottom: 10px;
+    }
+    .property-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 0 -9px;
+    }
+    .property-card {
+      flex: 1 1 270px;
+      background: #f9fafb;
+      border: 1px solid #e2e7ed;
+      border-radius: 8px;
+      margin: 9px;
+      padding: 16px 18px;
+      box-sizing: border-box;
+      min-width: 220px;
+      max-width: 310px;
+      transition: box-shadow 0.18s;
+    }
+    .property-card:hover {
+      box-shadow: 0 4px 24px rgba(2,128,144,0.09);
+    }
+    .property-card h4 {
+      margin: 0 0 7px 0;
+      color: #028090;
+      font-size: 1.09rem;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .property-card a {
+      color: #028090;
+      text-decoration: underline;
+      font-size: 0.98rem;
+      word-break: break-all;
+    }
+    .feature-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 0;
+      margin: 0 0 10px 0;
+      list-style: none;
+    }
+    .feature-list li {
+      background: #e8f6f8;
+      border-radius: 15px;
+      padding: 6px 15px;
+      font-size: 1rem;
+      color: #05668d;
+      margin-bottom: 4px;
+    }
+    .contact-section {
+      background: #f1c40f;
+      color: #222;
+      text-align: center;
+      padding: 40px 10px 35px 10px;
+      border-radius: 12px;
+      margin: 45px 0 0 0;
+    }
+    .contact-section h2 {
+      color: #222;
+      margin-bottom: 10px;
+    }
+    .contact-details {
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+    }
+    .contact-links a {
+      color: #028090;
+      text-decoration: none;
+      margin: 0 8px;
+      font-weight: 600;
+      font-size: 1.08rem;
+      transition: color 0.2s;
+    }
+    .contact-links a:hover {
+      color: #fff;
+      background: #028090;
+      padding: 3px 10px;
+      border-radius: 14px;
+    }
+    .locations-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 0 -8px;
+    }
+    .location-card {
+      flex: 1 1 200px;
+      background: #fcfcfc;
+      border: 1px solid #dde8ef;
+      border-radius: 8px;
+      margin: 8px;
+      padding: 16px 13px;
+      box-sizing: border-box;
+      min-width: 160px;
+      max-width: 220px;
+      transition: box-shadow 0.14s;
+    }
+    .location-card:hover {
+      box-shadow: 0 3px 18px rgba(2,128,144,0.08);
+      border-color: #028090;
+    }
+    .location-card h5 {
+      margin: 0 0 7px 0;
+      color: #028090;
+      font-size: 1.07rem;
+    }
+    .location-card a {
+      color: #05668d;
+      text-decoration: underline;
+      font-size: 0.97rem;
+      word-break: break-all;
+    }
+    .faq-list {
+      margin: 0; padding: 0;
+      list-style: none;
+    }
+    .faq-list li {
+      margin-bottom: 22px;
+    }
+    .faq-list strong {
+      color: #028090;
+    }
+    footer {
+      background: #05668d;
+      color: #f1f1f1;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 0.98rem;
+    }
+    @media (max-width: 900px) {
+      .property-list, .locations-grid { flex-direction: column; }
+      .container { padding: 0 8px; }
+      .section { padding: 20px 6px 18px 6px; }
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.3rem; }
+      .section h2 { font-size: 1.12rem; }
+      .cta-btn { font-size: 0.94rem; }
+      nav a { font-size: 0.97rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Antalya Property for Sale, Buy, Sell & Rent</h1>
+    <p>The best homes, apartments, villas, and commercial real estate in Antalya and surrounding areas. Buy, sell, or rent property in Antalya with Turkish Classified.</p>
+    <a class="cta-btn" href="#contact">Contact Us Now</a>
+  </header>
+  <nav>
+    <a href="https://turkishclassified.com">Home</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-sale">Properties for Sale</a>
+    <a href="https://turkishclassified.com/category/turkey-property-for-rent">Properties for Rent</a>
+    <a href="#locations">Antalya Locations</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="container">
+    <section class="section">
+      <h2>Welcome to Antalya's Leading Property Marketplace</h2>
+      <ul class="feature-list">
+        <li>Buy & Sell Apartments, Villas, and Homes in Antalya</li>
+        <li>Find Rental Properties: Short & Long Term</li>
+        <li>Direct Listings from Owners & Agents</li>
+        <li>No Middleman, No Commission Fees</li>
+        <li>Trusted by Thousands of Buyers & Sellers</li>
+        <li>Wide Selection of Properties Across Antalya</li>
+      </ul>
+      <p>
+        Looking for your dream property in Antalya? Whether you want to buy, sell, or rent, Turkish Classified offers a wide range of real estate listings in Antalya and its most popular neighborhoods. From luxury sea view villas to budget apartments, commercial spaces, and land, we connect you with the best opportunities in the Turkish Riviera.
+      </p>
+      <a class="cta-btn" href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">Browse Properties for Sale</a>
+      <a class="cta-btn" href="https://turkishclassified.com/category/turkey-property-for-rent" style="margin-left:12px;" target="_blank">Browse Properties for Rent</a>
+    </section>
+
+    <section class="section" id="locations">
+      <h2>Popular Locations in Antalya for Real Estate</h2>
+      <div class="locations-grid">
+        <div class="location-card">
+          <h5>Antalya City Center</h5>
+          <a href="https://turkishclassified.com/free-ads/antalya/323777" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Alanya</h5>
+          <a href="https://turkishclassified.com/free-ads/alanya/324190" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Belek</h5>
+          <a href="https://turkishclassified.com/free-ads/belek/321580" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Kaş</h5>
+          <a href="https://turkishclassified.com/free-ads/kas/308948" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Konyaaltı</h5>
+          <a href="https://turkishclassified.com/free-ads/konyaalti/324191" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Mahmutlar</h5>
+          <a href="https://turkishclassified.com/free-ads/mahmutlar/304964" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Kemer</h5>
+          <a href="https://turkishclassified.com/free-ads/kemer/308220" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Side</h5>
+          <a href="https://turkishclassified.com/free-ads/side/301238" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Lara</h5>
+          <a href="https://turkishclassified.com/free-ads/lara/8074174" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Kalkan</h5>
+          <a href="https://turkishclassified.com/free-ads/kalkan/3241914" target="_blank">View Listings</a>
+        </div>
+        <div class="location-card">
+          <h5>Gazipaşa</h5>
+          <a href="https://turkishclassified.com/free-ads/gazipasa/314812" target="_blank">View Listings</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Property Types Available in Antalya</h2>
+      <div class="property-list">
+        <div class="property-card">
+          <h4>Apartments for Sale &amp; Rent</h4>
+          <ul>
+            <li>1+1, 2+1, 3+1 modern flats</li>
+            <li>Sea view &amp; city center</li>
+            <li><a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">See all apartments</a></li>
+          </ul>
+        </div>
+        <div class="property-card">
+          <h4>Villas &amp; Luxury Homes</h4>
+          <ul>
+            <li>Private pool &amp; garden villas</li>
+            <li>Beachfront &amp; mountain view</li>
+            <li><a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">See all villas</a></li>
+          </ul>
+        </div>
+        <div class="property-card">
+          <h4>Commercial Properties</h4>
+          <ul>
+            <li>Shops, offices, hotels</li>
+            <li>Investment opportunities</li>
+            <li><a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">See commercial listings</a></li>
+          </ul>
+        </div>
+        <div class="property-card">
+          <h4>Land &amp; Plots</h4>
+          <ul>
+            <li>Residential &amp; commercial land</li>
+            <li>Investment land for construction</li>
+            <li><a href="https://turkishclassified.com/category/turkey-property-for-sale" target="_blank">See all land</a></li>
+          </ul>
+        </div>
+        <div class="property-card">
+          <h4>Short &amp; Long Term Rentals</h4>
+          <ul>
+            <li>Furnished apartments &amp; villas</li>
+            <li>Holiday homes &amp; monthly rentals</li>
+            <li><a href="https://turkishclassified.com/category/turkey-property-for-rent" target="_blank">See all rentals</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Why Buy, Sell or Rent Property in Antalya?</h2>
+      <ul class="feature-list">
+        <li>Year-round sunshine and Mediterranean lifestyle</li>
+        <li>Proximity to beaches, golf courses, and historical sites</li>
+        <li>Modern infrastructure and international airports</li>
+        <li>Safe environment and welcoming local community</li>
+        <li>Strong rental yields and capital appreciation</li>
+        <li>Easy process for foreign buyers and sellers</li>
+        <li>Residency permit opportunities for property buyers</li>
+        <li>Great investment for families, retirees, and expats</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>How It Works</h2>
+      <ol>
+        <li><strong>Search:</strong> Browse thousands of listings for sale or rent across Antalya and its popular neighborhoods.</li>
+        <li><strong>Contact:</strong> Use our direct contact options to reach out to owners or agents, or contact us for help.</li>
+        <li><strong>Visit:</strong> Arrange a viewing online or in-person. We’ll help you schedule property tours.</li>
+        <li><strong>Negotiate:</strong> Get support with price negotiations and paperwork from our experienced team if needed.</li>
+        <li><strong>Move In or Complete Sale:</strong> Rent or buy with confidence and enjoy your new property in Antalya!</li>
+      </ol>
+    </section>
+```
+**PART 1/2**  
+Let me know when to continue with PART 2 (rest of HTML: FAQ, Contact, Extras, Footer).
+
+```html name="antalya-property-landing-page-part2.html"
+    <section class="section" id="faq">
+      <h2>Frequently Asked Questions (FAQ)</h2>
+      <ul class="faq-list">
+        <li>
+          <strong>Can foreigners buy property in Antalya?</strong><br>
+          Yes! Foreigners can purchase property in Antalya and throughout Turkey. The buying process is straightforward, and our team can guide you with all the legal documentation.
+        </li>
+        <li>
+          <strong>What is the process to rent an apartment in Antalya?</strong><br>
+          Simply browse our <a href="https://turkishclassified.com/category/turkey-property-for-rent" target="_blank">rental listings</a>, contact the owner or agent directly, and arrange a viewing. We recommend having your documents (passport, residence permit, etc.) ready for a smooth process.
+        </li>
+        <li>
+          <strong>Are there any extra costs for buyers?</strong><br>
+          Standard closing costs include title deed tax, notary fees, and agency commission (if using an agent). No hidden charges when dealing directly with owners on Turkish Classified.
+        </li>
+        <li>
+          <strong>Can I get residency if I buy property?</strong><br>
+          Yes, property buyers in Turkey can apply for residency permits. Contact us for up-to-date rules and assistance.
+        </li>
+        <li>
+          <strong>How do I list my property for sale or rent?</strong><br>
+          Visit <a href="https://turkishclassified.com" target="_blank">Turkish Classified</a> and use the 'Post Free Ad' feature. You can list your property with photos and details for free!
+        </li>
+        <li>
+          <strong>I need more help. Can I talk to an agent in my language?</strong><br>
+          Of course! Our multi-lingual team can assist you in English, Russian, German, Arabic, and more. <a href="#contact">Contact us</a> for personal support.
+        </li>
+      </ul>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <h2>Contact Us for Antalya Property</h2>
+      <div class="contact-details">
+        <strong>Email:</strong> <a href="mailto:info@turkishclassified.com">info@turkishclassified.com</a><br>
+        <strong>WhatsApp / Phone:</strong> <a href="https://wa.me/905525959459" target="_blank">+90 552 59 59 4 59 2</a>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:info@turkishclassified.com">Send Email</a>
+        <a href="https://wa.me/905525959459" target="_blank">Chat on WhatsApp</a>
+        <a href="tel:+905525959459">Call Now</a>
+      </div>
+      <p style="margin-top:18px;">
+        Our team is ready to help you find the best property in Antalya. Contact us today for offers, legal advice, and local expertise!
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>About Turkish Classified</h2>
+      <p>
+        <a href="https://turkishclassified.com" target="_blank">Turkish Classified</a> is Turkey’s trusted real estate marketplace—connecting buyers, sellers, tenants, and landlords directly. No hidden fees, no middlemen—just transparent and reliable property deals in Antalya and all over Turkey.
+      </p>
+      <p>
+        Explore our platform for more listings and property opportunities in Antalya, Istanbul, Izmir, Bodrum, Fethiye, and beyond!
+      </p>
+      <a class="cta-btn" href="https://turkishclassified.com" target="_blank">Visit Turkish Classified</a>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 Turkish Classified | Antalya Property for Sale, Buy, Sell & Rent. <br>
+    <a href="mailto:info@turkishclassified.com" style="color:#f1c40f; text-decoration:underline;">info@turkishclassified.com</a>
+  </footer>
+</body>
+</html>
